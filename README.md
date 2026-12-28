@@ -8,13 +8,13 @@ Thanks for visiting my github profile!~
 ```js
 const LegGodt = {
     FavouriteLanguage: "Python / C",
-    OpenedIssues: 0,
-    OpenedPullRequests: 5,
-    TotalCommits: 7980,
-    Stars: 11,
+    OpenedIssues: {{ ISSUES }},
+    OpenedPullRequests: {{ PULL_REQUESTS }},
+    TotalCommits: {{ COMMITS }},
+    Stars: NaN,
     Repositories: {
-       Created: 26,
-       Contributed: 0
+       Created: {{ REPOSITORIES }},
+       Contributed: {{ REPOSITORIES_CONTRIBUTED_TO }}
     },
 }; //I'm an Object, uwu
 ```
@@ -33,5 +33,5 @@ const LegGodt = {
     </p>
 </details>
 
-<!-- Last updated on Sun Dec 27 2026 21:57:43 GMT+0000 (Coordinated Universal Time) ;-;-->
-<i>Last updated on 27th December 2026 using magic</i> 🎄 
+<!-- Last updated on Mon Dec 28 2026 05:21:53 GMT+0000 (Coordinated Universal Time) ;-;-->
+<i>Last updated on 28th December 2026 using magic</i> 🎄 
